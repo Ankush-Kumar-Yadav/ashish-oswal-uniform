@@ -1,0 +1,218 @@
+ 
+  /* Navbar background */
+  .navbar {
+    background-color: #00796B; /* Teal */
+  }
+
+  /* Logo Sizing */
+  .navbar-brand img {
+    max-height: 60px;
+    width: auto;
+  }
+
+  /* Navbar menu container */
+  .navbar-nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+  }
+
+  /* Nav Link Styling */
+  .navbar-nav .nav-link {
+    color: #FAFAFA; /* Soft white text */
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s, background-color 0.3s;
+  }
+
+  /* Hover & Active Link */
+  .navbar-nav .nav-link:hover,
+  .navbar-nav .nav-link.active {
+    color: #37474F; /* Charcoal gray text */
+    background-color: #FBC02D; /* Golden Yellow accent */
+    border-radius: 5px;
+  }
+
+  /* Ensure dropdown items wrap and fit on smaller screens */
+.dropdown-menu .dropdown-item {
+  white-space: normal; /* Allow text to wrap */
+  word-wrap: break-word; /* Break long words if needed */
+  max-width: 100%; /* Prevent it from extending beyond the container */
+}
+
+@media (max-width: 576px) {
+  .dropdown-menu .dropdown-item {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+ 
+  /* Show dropdown on hover for desktop */
+@media (min-width: 992px) {
+  .navbar .dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0; /* optional: fix spacing */
+  }
+
+  .navbar .dropdown-toggle::after {
+    transition: transform 0.3s ease;
+  }
+
+  .navbar .dropdown:hover .dropdown-toggle::after {
+    transform: rotate(180deg); /* optional: flip the caret icon */
+  }
+}
+
+  /* Mobile Styling */
+  @media (max-width: 991.98px) {
+    .navbar-nav {
+      background-color: #00796B; /* Teal */
+      padding: 1rem;
+      border-radius: 0.5rem;
+    }
+
+    .navbar-nav .nav-link {
+      margin-bottom: 0.5rem;
+    }
+  }                                               
+
+
+/* Body and Base Text */
+body {
+  background-color: #FAFAFA; /* light background */
+  color: #37474F; /* Charcoal Gray text */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Hero Section */
+section.py-5.text-center.bg-dark {
+  background-color: #091110 !important; /* green */
+  color: #FAFAFA !important; /* White text */
+  padding: 4rem 0;
+}
+
+/* Section Headings */
+h2.fw-bold {
+  color: #00796B; /* Teal */
+  border-bottom: 3px solid #FBC02D; /* Golden Yellow */
+  display: inline-block;
+  padding-bottom: 0.5rem;
+  margin-bottom: 2rem;
+  font-weight: 800;
+}
+
+/* Product Cards */
+.card {
+  border: 1px solid #DCE2E2;
+  border-radius: 0.5rem;
+  transition: all 0.3s ease-in-out;
+  background-color: #FFFFFF;
+}
+
+.card:hover {
+  border-color: #FBC02D; /* Golden Yellow */
+  box-shadow: 0 8px 20px rgba(251, 192, 45, 0.25); /* Yellow shadow */
+}
+
+/* Card Image */
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+  border-top-left-radius: 0.5rem;
+  border-top-right-radius: 0.5rem;
+}
+
+/* Card Titles */
+.card-title {
+  color: #00796B; /* Teal */
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+/* Card Text */
+.card-text,
+.card p {
+  color: #37474F; /* Charcoal Gray */
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Buttons */
+.btn-outline-dark {
+  color: #00796B; /* Teal */
+  border-color: #00796B;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-outline-dark:hover {
+  background-color: #FBC02D; /* Golden Yellow */
+  color: #37474F; /* Charcoal Gray */
+  border-color: #FBC02D;
+  box-shadow: 0 4px 10px rgba(251, 192, 45, 0.4);
+}
+
+/* CTA Section */
+#custom-orders {
+  background-color: #FBC02D; /* Golden Yellow */
+  color: #37474F; /* Charcoal Gray */
+  padding: 4rem 1rem;
+  text-align: center;
+  border-radius: 0.5rem;
+  margin-top: 4rem;
+}
+
+#custom-orders h2 {
+  font-weight: 800;
+  font-size: 2.25rem;
+  margin-bottom: 1rem;
+  color: #37474F; /* Charcoal Gray */
+}
+
+#custom-orders p {
+  font-size: 1.1rem;
+  max-width: 720px;
+  margin: 0 auto 2rem;
+  color: #37474F;
+}
+
+#custom-orders .btn-dark {
+  background-color: #00796B; /* Teal */
+  border-color: #00796B;
+  color: #FAFAFA; /* White */
+  font-weight: 700;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  transition: background-color 0.3s ease;
+}
+
+#custom-orders .btn-dark:hover {
+  background-color: #37474F; /* Charcoal Gray */
+  border-color: #37474F;
+  color: #FAFAFA;
+  box-shadow: 0 6px 15px rgba(55, 71, 79, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  h2.fw-bold {
+    font-size: 1.75rem;
+  }
+
+  .card-img-top {
+    height: 180px;
+  }
+
+  #custom-orders h2 {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn-outline-dark,
+  .btn-dark {
+    width: 100%;
+    text-align: center;
+  }
+}

@@ -1,0 +1,78 @@
+ 
+  /* Navbar background */
+  .navbar {
+    background-color: #00796B; /* Teal */
+  }
+
+  /* Logo Sizing */
+  .navbar-brand img {
+    max-height: 60px;
+    width: auto;
+  }
+
+  /* Navbar menu container */
+  .navbar-nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+  }
+
+  /* Nav Link Styling */
+  .navbar-nav .nav-link {
+    color: #FAFAFA; /* Soft white text */
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s, background-color 0.3s;
+  }
+
+  /* Hover & Active Link */
+  .navbar-nav .nav-link:hover,
+  .navbar-nav .nav-link.active {
+    color: #37474F; /* Charcoal gray text */
+    background-color: #FBC02D; /* Golden Yellow accent */
+    border-radius: 5px;
+  }
+
+  /* Ensure dropdown items wrap and fit on smaller screens */
+.dropdown-menu .dropdown-item {
+  white-space: normal; /* Allow text to wrap */
+  word-wrap: break-word; /* Break long words if needed */
+  max-width: 100%; /* Prevent it from extending beyond the container */
+}
+
+@media (max-width: 576px) {
+  .dropdown-menu .dropdown-item {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+ 
+  /* Show dropdown on hover for desktop */
+@media (min-width: 992px) {
+  .navbar .dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0; /* optional: fix spacing */
+  }
+
+  .navbar .dropdown-toggle::after {
+    transition: transform 0.3s ease;
+  }
+
+  .navbar .dropdown:hover .dropdown-toggle::after {
+    transform: rotate(180deg); /* optional: flip the caret icon */
+  }
+}
+
+  /* Mobile Styling */
+  @media (max-width: 991.98px) {
+    .navbar-nav {
+      background-color: #00796B; /* Teal */
+      padding: 1rem;
+      border-radius: 0.5rem;
+    }
+
+    .navbar-nav .nav-link {
+      margin-bottom: 0.5rem;
+    }
+  }

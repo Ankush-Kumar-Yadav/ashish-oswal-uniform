@@ -1,0 +1,165 @@
+ .carousel,
+    .carousel-inner,
+    .carousel-item {
+      width: 100%;
+      height: 70vh;
+    }
+
+    .carousel-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top; /* Show top part of the image */
+    }
+    
+
+   /* Tablet screens (≤768px) */
+    @media (max-width: 968px) {
+      .carousel,
+      .carousel-inner,
+      .carousel-item {
+        height: 60vh;
+      }
+    }
+    @media (max-width: 780px) {
+      .carousel,
+      .carousel-inner,
+      .carousel-item {
+        height: 60vh;
+      }
+    }
+     @media (max-width: 820px) {
+      .carousel,
+      .carousel-inner,
+      .carousel-item {
+        height: 40vh;
+      }
+    }
+
+    /* Mobile screens (≤576px) */
+    @media (max-width: 640px) {
+      .carousel,
+      .carousel-inner,
+      .carousel-item {
+        height: 30vh;
+      }
+    }
+    .product-card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  color: #fff;
+  transition: transform 0.4s ease, box-shadow 0.4s ease, background 0.6s ease;
+  background: linear-gradient(135deg, #00796B, #004D40); /* Teal shades */
+  position: relative;
+}
+
+.product-card:hover {
+  transform: translateY(-20px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+  background: linear-gradient(135deg, #004D40, #00796B); /* Reverse teal gradient */
+}
+
+.product-card img {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.product-card .card-body {
+  background: transparent;
+  padding: 1.2rem;
+}
+
+.product-card .card-title {
+  font-weight: bold;
+  color: #FAFAFA; /* Soft white */
+}
+
+.product-card .card-text {
+  color: #ECEFF1; /* Light gray-blue */
+  font-size: 0.95rem;
+}
+
+/* Button matches navbar hover background (Golden Yellow) */
+.product-card .btn {
+  background-color: transparent;
+  border: 2px solid #FBC02D;
+  color: #FBC02D;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.product-card .btn:hover {
+  background-color: #FBC02D;
+  color: #37474F; /* Charcoal text on yellow */
+}
+
+.about-section {
+  background-color: #f5f5f5; /* Light gray background */
+  color: #37474F; /* Charcoal gray text */
+}
+
+.about-section .section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: black; /* Golden yellow accent */
+}
+
+.about-section p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.about-section .btn-dark {
+  background-color: #00796B; /* Teal button */
+  border: none;
+}
+
+.about-section .btn-dark:hover {
+  background-color: #004D40;
+}
+
+.about-img {
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Contact Section Styling */
+ 
+.bg-teal-gradient {
+  background: linear-gradient(135deg, #00796B, #004D40);
+}
+
+/* Unique Contact Section Styles */
+.contact-section-modern {
+  background-color: #f0f0f0;
+}
+
+.contact-section-modern h2,
+.contact-section-modern h4 {
+  color: #FBC02D; /* Golden yellow */
+}
+
+.contact-section-modern .form-control {
+  border: 1px solid #ccc;
+  box-shadow: none;
+}
+
+.contact-section-modern .form-control:focus {
+  border-color: #00796B;
+  box-shadow: 0 0 0 0.2rem rgba(0, 121, 107, 0.15);
+}
+
+.contact-section-modern .btn-teal {
+  background-color: #00796B;
+  color: white;
+  border: none;
+  transition: background 0.3s ease;
+}
+
+.contact-section-modern .btn-teal:hover {
+  background-color: #004D40;
+}
+
